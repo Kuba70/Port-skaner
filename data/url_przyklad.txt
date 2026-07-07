@@ -1,0 +1,4 @@
+# Wklej adresy URL do skanowania – jeden na linię
+# Przykłady (usuń komentarze i wstaw swoje adresy):
+# https://example.com
+# https://target.com
